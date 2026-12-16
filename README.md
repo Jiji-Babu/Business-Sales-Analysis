@@ -234,22 +234,3 @@ These insights help management understand business performance, identify areas r
 
 ---
 
-## 👋 About Me
-
-Hi! I'm **Jiji Babu**, an aspiring Data Analyst interested in transforming raw data into meaningful business insights.
-
-I work with SQL, Python, Microsoft Excel, Power BI, and Tableau to explore datasets, analyze business performance, and develop data-driven solutions.
-
-I enjoy solving analytical problems, building dashboards, and continuously improving my technical skills.
-
-📌 **GitHub:** [Jiji-](https://github.com/Jiji-1905)2026
-
----
-
-\<p align="center">
-&#x20; \<b>⭐ If you find this project interesting, feel free to explore my other repositories!\</b>
-\</p>
-
-\<p align="center">
-&#x20; \<i>Turning Data into Insights | Building Analytics Solutions | Learning Every Day\</i>
-\</p>
